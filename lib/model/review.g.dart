@@ -15,5 +15,5 @@ Review _$ReviewFromJson(Map<String, dynamic> json) => Review(
 Map<String, dynamic> _$ReviewToJson(Review instance) => <String, dynamic>{
   'message': instance.message,
   'user': instance.user,
-  'date': instance.date.toIso8601String(),
+  'date': _dateTimeToJson(instance.date),
 };

@@ -82,7 +82,7 @@ class UserNotifier extends ChangeNotifier {
   void signInWithGoogle(BuildContext context) async {
     try {
       var instance = GoogleSignIn.instance;
-      final GoogleSignInAccount? googleUser = await instance.authenticate();
+      final GoogleSignInAccount googleUser = await instance.authenticate();
 
       // Obtain the auth details from the request
       final GoogleSignInAuthentication googleAuth = googleUser!.authentication;
